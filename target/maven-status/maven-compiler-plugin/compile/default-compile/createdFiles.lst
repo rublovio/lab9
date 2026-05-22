@@ -1,0 +1,12 @@
+gtrd/nb/lpnu/lab9/physics/FormulaParameter.class
+gtrd/nb/lpnu/lab9/physics/FormulaDefinition.class
+gtrd/nb/lpnu/lab9/physics/FormulaCatalog.class
+gtrd/nb/lpnu/lab9/physics/FormulaKey.class
+gtrd/nb/lpnu/common/io/ConsoleIo.class
+gtrd/nb/lpnu/lab9/workflow/CommandProcessor$Command.class
+gtrd/nb/lpnu/lab9/Main.class
+gtrd/nb/lpnu/lab9/physics/CalculationResult.class
+gtrd/nb/lpnu/lab9/webui/HtmlPages.class
+gtrd/nb/lpnu/lab9/webui/WebServer.class
+gtrd/nb/lpnu/lab9/workflow/CommandProcessor.class
+gtrd/nb/lpnu/lab9/workflow/LaboratoryProgram.class
